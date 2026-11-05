@@ -1,0 +1,2 @@
+# sodaslim
+Static site
